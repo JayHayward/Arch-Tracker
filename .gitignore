@@ -1,0 +1,7 @@
+tracker_0.py
+old_versions
+structure_backup*
+*_data.json
+icons/
+__pycache__/
+*.pyc
